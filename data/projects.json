@@ -1,0 +1,133 @@
+{
+  "projects": [
+    {
+      "id": "villa-natura",
+      "name": "Villa Natura",
+      "location": "Budapest, Sashalom",
+      "year": 2024,
+      "area": 320,
+      "categories": ["csaladi-haz", "luxus-villa", "kulcsrakesz"],
+      "category_labels": ["Családi ház", "Luxus villa", "Kulcsrakész"],
+      "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1600&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "short_description": "Minimalista, fenntartható luxus családi ház szerkezetkész és kulcsrakész kivitelezésben, hőszivattyús energiarendszerrel.",
+      "description": "A Villa Natura egy 320 m² hasznos alapterületű, minimalista formavilágú luxus családi ház Budapest XVI. kerületében, Sashalmon. A megbízás teljes körű generálkivitelezésre szólt: a Vertex Struktúra Kft. a vázlatterv jóváhagyásától egészen a kulcsrakész átadásig minden fázist egy kézben tartott. A ház letisztult, monolit tömegformálását nyersbeton felületek, nagy üvegfelületek és meleg tónusú faburkolatok jellemzik. A fenntarthatóság központi szerepet kapott: a teljes fűtési-hűtési rendszer levegő-víz hőszivattyúra épül, padlófűtéssel és aktív hűtéssel kombinálva, amelyet napelemes rendszer egészít ki. A belső szakembergárdánk statikusai a nagy fesztávú nappali vasbeton áthidalásait tervezték és felügyelték, projektmenedzserünk pedig a fix áras, e-naplóval dokumentált ütemtervet 11 hónap alatt, határidőre teljesítette.",
+      "premium_materials": [
+        "Pohorje lucfenyő szálcsiszolt homlokzati lambéria",
+        "Nagyméretű, hőszigetelt alumínium nyílászárók (3 rétegű üvegezés)",
+        "Mikrocement padló és falfelületek a nappali térben",
+        "Levegő-víz hőszivattyús gépészet padlófűtéssel és -hűtéssel",
+        "8,5 kWp monokristályos napelemes rendszer energiatárolóval"
+      ],
+      "phases": [
+        {
+          "name": "Vázlatterv és koncepció",
+          "detail": "Az ügyfél igényeinek felmérése, telekadottságok elemzése, tömegvázlat és belső funkcionális elrendezés kidolgozása."
+        },
+        {
+          "name": "Engedélyezési és kiviteli terv",
+          "detail": "Építész, statikus és gépész szakági tervek összehangolása, az építési engedély beszerzése, részletes kiviteli tervdokumentáció."
+        },
+        {
+          "name": "Szerkezetkész kivitelezés",
+          "detail": "Alapozás, vasbeton és falazott szerkezetek építése, tetőszerkezet, nyílászárók beépítése, homlokzati hőszigetelés."
+        },
+        {
+          "name": "Kulcsrakész átadás",
+          "detail": "Teljes gépészet és villanyszerelés, burkolatok, belsőépítészeti kivitelezés, kertépítés és műszaki átadás-átvétel."
+        }
+      ],
+      "team_role": "A Vertex Struktúra Kft. teljes körű generálkivitelezőként járt el. Saját építész- és statikusgárdánk készítette a kiviteli terveket, szakági művezetőink napi szinten koordinálták a betonszerkezeti, gépészeti és belsőépítészeti alvállalkozókat, a projektmenedzser pedig fix áras szerződés mellett, folyamatos e-napló vezetéssel garantálta a minőséget és a határidőt."
+    },
+    {
+      "id": "hillside-rezidencia",
+      "name": "Hillside Rezidencia",
+      "location": "Budai-hegység, Budapest",
+      "year": 2023,
+      "area": 480,
+      "categories": ["luxus-villa", "kulcsrakesz"],
+      "category_labels": ["Luxus villa", "Kulcsrakész"],
+      "image": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1600&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "short_description": "Modern, panorámás luxusvilla vasbeton tartószerkezettel és integrált high-tech okosotthon-rendszerrel.",
+      "description": "A Hillside Rezidencia egy 480 m²-es, többszintes luxusvilla a Budai-hegység lankáin, lélegzetelállító városi panorámával. A meredek terepadottság komoly mérnöki kihívást jelentett: belső statikusaink támfalrendszert és monolit vasbeton vázszerkezetet terveztek, amely lehetővé tette a hegyoldalba simuló, konzolosan kinyúló teraszok kialakítását. Az épület teljes egészében okosotthon-rendszerrel van felszerelve: a fűtés, hűtés, árnyékolás, világítás, biztonságtechnika és a multimédia központi KNX rendszeren keresztül vezérelhető. A nagy üvegfelületek elektromosan vezérelt árnyékolást kaptak, a wellness-szint pedig saját klímazónával és úszómedence-gépészettel rendelkezik. A projektet a Vertex Struktúra Kft. kulcsrakész generálkivitelezésben valósította meg.",
+      "premium_materials": [
+        "Monolit látszóbeton vázszerkezet és konzolos teraszok",
+        "Strukturális üvegfalak elektromos belső árnyékolással",
+        "KNX alapú okosotthon-rendszer teljes épületautomatizálással",
+        "Természetes kőburkolatok (mészkő, travertin) bel- és kültéren",
+        "Beltéri úszómedence egyedi vízgépészettel és klímazónával"
+      ],
+      "phases": [
+        {
+          "name": "Vázlatterv és terepelemzés",
+          "detail": "Geodéziai és talajmechanikai vizsgálat, a meredek terepre illeszkedő tömegkoncepció és panorámaorientáció kialakítása."
+        },
+        {
+          "name": "Engedélyezési és kiviteli terv",
+          "detail": "Statikai modellezés a vasbeton vázra és támfalakra, gépészeti és okosotthon szakági tervek integrálása, engedélyeztetés."
+        },
+        {
+          "name": "Szerkezetkész kivitelezés",
+          "detail": "Mélyalapozás, támfalrendszer, monolit vasbeton vázszerkezet és konzolok kivitelezése, homlokzati üvegfalak beépítése."
+        },
+        {
+          "name": "Kulcsrakész átadás",
+          "detail": "KNX automatizálás programozása, wellness-gépészet, prémium kőburkolatok, belsőépítészet és teljes körű műszaki átadás."
+        }
+      ],
+      "team_role": "A Vertex Struktúra Kft. a koncepciótól a kulcsrakész átadásig generálkivitelezőként teljesítette a projektet. Saját mérnökeink végezték a komplex statikai tervezést és a terepkezelést, szakági művezetőink felügyelték a vasbeton-szerkezetépítést és az okosotthon-integrációt, projektmenedzserünk pedig az e-naplóval dokumentált, 18 hónapos kivitelezést koordinálta."
+    },
+    {
+      "id": "urban-loft",
+      "name": "Urban Loft",
+      "location": "Budapest, Belváros",
+      "year": 2022,
+      "area": 210,
+      "categories": ["szerkezetkesz", "kulcsrakesz"],
+      "category_labels": ["Szerkezetkész", "Kulcsrakész"],
+      "image": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1600&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "short_description": "Történelmi ipari épület teljes körű szerkezeti megerősítése és belsőépítészeti luxus-kivitelezése loft otthonná.",
+      "description": "Az Urban Loft egy budapesti belvárosi, műemléki védettség alatt álló ipari épület 210 m²-es felső szintjének teljes körű átépítése egy reprezentatív loft otthonná. A projekt legnagyobb kihívása a meglévő, közel száz éves öntöttvas és acél tartószerkezet állapotfelmérése és statikai megerősítése volt a megőrzött ipari karakter érintetlenül hagyása mellett. Belső statikusaink roncsolásmentes vizsgálatok alapján terveztek meg egy diszkrét acél megerősítő rendszert, amely a modern teherbírási követelményeket is kielégíti. A belsőépítészeti koncepció a nyers téglafalakat, az eredeti acélgerendákat és az új, prémium felületeket ötvözi: mikrocement, tölgyfa padló és egyedi gyártású bútorok. A Vertex Struktúra Kft. a szerkezetmegerősítéstől a kulcsrakész belsőépítészeti átadásig minden munkafázist elvégzett.",
+      "premium_materials": [
+        "Roncsolásmentesen vizsgált és megerősített eredeti acélszerkezet",
+        "Tisztított és konzervált nyers téglafalak (látszó felületek)",
+        "Tömör tölgyfa padló és egyedi gyártású beépített bútorok",
+        "Mikrocement felületek a vizes helyiségekben és a konyhában",
+        "Ipari karakterű, egyedi tervezésű világítástechnika"
+      ],
+      "phases": [
+        {
+          "name": "Állapotfelmérés és koncepció",
+          "detail": "A meglévő ipari szerkezet roncsolásmentes statikai vizsgálata, műemléki egyeztetés, a loft funkcionális koncepciójának kidolgozása."
+        },
+        {
+          "name": "Engedélyezési és kiviteli terv",
+          "detail": "Szerkezetmegerősítési kiviteli terv, belsőépítészeti tervdokumentáció, gépészeti és villamos szakági tervek, hatósági engedélyeztetés."
+        },
+        {
+          "name": "Szerkezeti megerősítés (szerkezetkész)",
+          "detail": "Az acél tartószerkezet diszkrét megerősítése, új födémrétegek, válaszfalak és teljes gépészeti-villamos alaphálózat kiépítése."
+        },
+        {
+          "name": "Kulcsrakész belsőépítészet",
+          "detail": "Prémium felületképzések, egyedi bútorok beépítése, világítástechnika, gépészeti finiselés és teljes körű műszaki átadás-átvétel."
+        }
+      ],
+      "team_role": "A Vertex Struktúra Kft. generálkivitelezőként a teljes folyamatot egy kézben tartotta. Saját statikusaink tervezték meg a műemléki szerkezet megerősítését, belsőépítész-koordinátorunk és szakági művezetőink felügyelték az egyedi kivitelezést, projektmenedzserünk pedig fix áras szerződéssel, e-naplós dokumentációval, 9 hónap alatt adta át a kész otthont."
+    }
+  ]
+}
